@@ -51,10 +51,11 @@
 
 - Controle de entradas, saídas e histórico de movimentações de estoque, incluindo consumo de insumos por produto
 - Autenticação stateless com JWT e autorização por cargos com hierarquia (Spring Security)
+- Documentação interativa dos endpoints com Swagger/OpenAPI
 - Versionamento do banco com Flyway e persistência em PostgreSQL
-- Testes unitários e de controller com JUnit, Mockito e cobertura com JaCoCo
+- Testes unitários e de controller com JUnit, Mockito e cobertura com JaCoCo + SonarQube
 
-`Java` · `Spring Boot` · `Spring Security` · `PostgreSQL` · `Flyway`
+`Java` · `Spring Boot` · `Spring Security` · `PostgreSQL` · `Flyway` · `Swagger` · `SonarQube`
 
 ---
 
