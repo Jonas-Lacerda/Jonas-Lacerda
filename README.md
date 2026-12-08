@@ -10,13 +10,15 @@
   "⁠A tecnologia é um mecanismo de liberação de recursos. Ela pode tornar abundante o que antes era escasso."
 </p>
 ---
-🧠 Sobre mim
-🔭 Estudante de Bacharelado em Engenharia de Software na Uniamérica (4/8)<br>
-🧑‍💻 Foco em desenvolvimento Back-End com Java e Spring<br>
-🌱 Atualmente aprendendo: Spring Security, testes automatizados e redes<br>
-🎯 Objetivo: conquistar meu primeiro estágio como Desenvolvedor Back-End
+### 🧠 Sobre mim
+<br/>
+• 🔭 Estudante de Bacharelado em Engenharia de Software na Uniamérica (4/8)<br>
+• 🧑‍💻 Foco em desenvolvimento Back-End com Java e Spring<br>
+• 🌱 Atualmente aprendendo: Ambiente Spring e Conteinerização<br>
+• 🎯 Objetivo: conquistar meu primeiro estágio como Desenvolvedor Back-End<br/>
 ---
-🛠️ Tecnologias
+### 🛠️ Tecnologias
+<br/>
 <p align="center">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white" alt="Java"/>
   <img src="https://img.shields.io/badge/Spring\_Boot-6DB33F?style=for-the-badge\&logo=springboot\&logoColor=white" alt="Spring Boot"/>
@@ -33,15 +35,16 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white" alt="GitHub"/>
 </p>
 ---
-🚀 Projeto em destaque
-O Buteco — API REST de controle de estoque para um bar/restaurante (projeto acadêmico em equipe).
-Controle de entradas, saídas e histórico de movimentações de estoque, incluindo consumo de insumos por produto
-Autenticação stateless com JWT e autorização por cargos com hierarquia (Spring Security)
-Versionamento do banco com Flyway e persistência em PostgreSQL
-Testes unitários e de controller com JUnit, Mockito e cobertura com JaCoCo
-`Java` · `Spring Boot` · `Spring Security` · `PostgreSQL` · `Flyway`
+###🚀 Projeto em destaque
+<br/>
+• O Buteco — API REST de controle de estoque para um bar/restaurante (projeto acadêmico em equipe).<br/>
+• Controle de entradas, saídas e histórico de movimentações de estoque, incluindo consumo de insumos por produto<br/>
+• Autenticação stateless com JWT e autorização por cargos com hierarquia (Spring Security)<br/>
+• Versionamento do banco com Flyway e persistência em PostgreSQL<br/>
+• Testes unitários e de controller com JUnit, Mockito e cobertura com JaCoCo<br/>
+`Java` · `Spring Boot` · `Spring Security` · `PostgreSQL` · `Flyway`<br/>
 ---
-📬 Contato
+###📬 Contato
 <div align="center">
   <a href="https://www.linkedin.com/in/jonas-lacerda-pereira-605162320" target="\_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white" alt="LinkedIn"/>
